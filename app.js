@@ -11,7 +11,7 @@ const MongoStore = require("connect-mongo");
 
 const app = express();
 
-mongoose.connect("mongodb+srv://tacobellcommercial:" + process.env.PASSWORD + "@cluster0.0zda3uf.mongodb.net/", {
+mongoose.connect("mongodb+srv://tacobellcommercial:" + process.env.CH_PASSWORD + "@cluster0.0zda3uf.mongodb.net/", {
   useNewUrlParser: true,
   useUnifiedTopology: true
 });
