@@ -42,7 +42,7 @@ app.use(session({
   resave: false,
   saveUninitialized: false,
   store: MongoStore.create({
-    mongoUrl: "mongodb+srv://tacobellcommercial:" + process.env.PASSWORD + "@cluster0.0zda3uf.mongodb.net/"
+    mongoUrl: "mongodb+srv://tacobellcommercial:" + process.env.CH_PASSWORD + "@cluster0.0zda3uf.mongodb.net/"
   }),
   cookie: {
     maxAge: 14*24*60*60*1000
