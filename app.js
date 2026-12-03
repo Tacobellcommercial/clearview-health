@@ -33,7 +33,10 @@ const doctorLookupRouter = require("./routes/doctorLookup");
 const doctorProfileRouter = require("./routes/doctorProfile");
 const requestDoctorRouter = require("./routes/requestDoctor");
 
+const path = require('path');
+
 app.use(bodyParser.urlencoded({extended: true}))
+app.set('views', path.join(__dirname, 'views'));
 app.set("view engine", "ejs")
 app.use(express.static("public"));
 
